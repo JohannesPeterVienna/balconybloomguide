@@ -122,7 +122,7 @@ export const STATIC_PAGES = [
 <h2 id="liability">External links</h2>
 <p>External links were checked when the page was published or last reviewed. We have no influence on the content of other websites and are not responsible for it.</p>
 <h2 id="odr">Consumer disputes</h2>
-<p>This website does not sell goods or services to consumers.</p>`)
+<p>The gardening guides are free. To buy the optional printable planner, follow the link to the AdStern shop.</p>`)
   },
   {
     path: '/privacy/', title: 'Privacy policy – Balcony Bloom Guide',
