@@ -288,7 +288,7 @@ ${relatedCards(m.related)}
 </article><aside class="side" aria-label="Advertisement">${AD('side')}</aside></div>`;
   pages.push({ path: `/guides/${s}/`, kind: 'guide', ads: true, modified: observed ? '2026-11-22' : EW_ISO, title: m.title, description: m.description, html, navCurrent: '/guides/',
     crumbs: [['Home', '/'], ['Guides', '/guides/'], [m.h1, `/guides/${s}/`]],
-    schema: [{ '@type': 'Article', headline: m.h1, description: m.description, datePublished: PUBLISHED_ISO, dateModified: observed ? '2026-11-22' : EW_ISO, inLanguage: 'en', mainEntityOfPage: `${SITE}/guides/${s}/`, publisher: { '@type': 'Organization', name: 'AdStern – Agentur für digitales Marketing', url: SITE + '/about/' } }, faq].filter(Boolean) });
+    schema: [{ '@type': 'Article', headline: m.h1, description: m.description, datePublished: PUBLISHED_ISO, dateModified: observed ? '2026-11-22' : EW_ISO, inLanguage: 'en', mainEntityOfPage: `${SITE}/guides/${s}/`, publisher: { '@type': 'Organization', name: 'AdStern', slogan: 'Strategie. Kreation. Digitale Ideen.', url: SITE + '/about/' } }, faq].filter(Boolean) });
 }
 
 // plant profiles
@@ -308,7 +308,7 @@ ${relatedCards(m.related)}
 </article><aside class="side" aria-label="Advertisement">${AD('side')}</aside></div>`;
   pages.push({ path: `/plants/${s}/`, kind: 'guide', ads: true, modified: PLANTS_CHANGED.includes(s) ? EW_ISO : UPDATED_ISO, title: m.title, description: m.description, html, navCurrent: '/plants/',
     crumbs: [['Home', '/'], ['Plant profiles', '/plants/'], [short, `/plants/${s}/`]],
-    schema: [{ '@type': 'Article', headline: m.h1, description: m.description, datePublished: UPDATED_ISO, dateModified: PLANTS_CHANGED.includes(s) ? EW_ISO : UPDATED_ISO, inLanguage: 'en', mainEntityOfPage: `${SITE}/plants/${s}/`, publisher: { '@type': 'Organization', name: 'AdStern – Agentur für digitales Marketing', url: SITE + '/about/' } }, faq].filter(Boolean) });
+    schema: [{ '@type': 'Article', headline: m.h1, description: m.description, datePublished: UPDATED_ISO, dateModified: PLANTS_CHANGED.includes(s) ? EW_ISO : UPDATED_ISO, inLanguage: 'en', mainEntityOfPage: `${SITE}/plants/${s}/`, publisher: { '@type': 'Organization', name: 'AdStern', slogan: 'Strategie. Kreation. Digitale Ideen.', url: SITE + '/about/' } }, faq].filter(Boolean) });
 }
 
 // tools
@@ -474,7 +474,7 @@ ${relatedCards(['tools/frost-dates', 'tools/sun-hours', 'tools/pot-weight'])}
 <p class="reviewed">Published: ${EW}. Found an error? <a href="/contact/">Tell us</a>.</p></div></article>`;
   pages.push({ path: '/plants/reference/', kind: 'tool', ads: true, modified: EW_ISO, title: REFMETA.title, description: REFMETA.description, html, navCurrent: '/plants/', scripts: ['data.js', 'plan.js', 'tools.js'],
     crumbs: [['Home', '/'], ['Plant profiles', '/plants/'], ['Reference', '/plants/reference/']],
-    schema: [{ '@type': 'Dataset', name: REFMETA.h1, description: REFMETA.description, url: `${SITE}/plants/reference/`, inLanguage: 'en', dateModified: EW_ISO, creator: { '@type': 'Organization', name: 'AdStern – Agentur für digitales Marketing', url: SITE + '/about/' }, isBasedOn: ['https://extension.colostate.edu/resource/vegetable-planting-guide/', 'https://extension.umd.edu/resource/types-containers-growing-vegetables'] }] });
+    schema: [{ '@type': 'Dataset', name: REFMETA.h1, description: REFMETA.description, url: `${SITE}/plants/reference/`, inLanguage: 'en', dateModified: EW_ISO, creator: { '@type': 'Organization', name: 'AdStern', slogan: 'Strategie. Kreation. Digitale Ideen.', url: SITE + '/about/' }, isBasedOn: ['https://extension.colostate.edu/resource/vegetable-planting-guide/', 'https://extension.umd.edu/resource/types-containers-growing-vegetables'] }] });
 }
 
 
